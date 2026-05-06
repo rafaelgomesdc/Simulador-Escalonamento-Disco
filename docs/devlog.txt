@@ -1,0 +1,5 @@
+- Continuar estudando versionamento
+    - tag
+    - v0.0.1
+    - docs
+- Criar um documento para registrar cada execução da função fcfs
